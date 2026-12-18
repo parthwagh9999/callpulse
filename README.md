@@ -6,6 +6,16 @@
 
 ![CallPulse Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Countdown Header | 2. Meeting Countdown & Free Gap |
+| :---: | :---: |
+| ![1. Countdown Header](docs/01-overview.png)<br>_Shows free deep-work window when no calls are imminent._ | ![2. Meeting Countdown & Free Gap](docs/02-action.png)<br>_Tracks upcoming calls with instant Join link detection._ |
+
+| 3. Agenda Notes & 2m Late | 4. Zero-Login .ICS Feed Sync |
+| :---: | :---: |
+| ![3. Agenda Notes & 2m Late](docs/03-controls.png)<br>_Save private prep notes and trigger a 1-click Running 2m Late message._ | ![4. Zero-Login .ICS Feed Sync](docs/04-result.png)<br>_Imports events locally from private ICS feeds without OAuth sign-in._ |
+
 ## Overview
 Toolbar countdown to your next meeting with 1-click call join and auto-mute—zero OAuth login. Built using `Toolbar Action Popup, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -56,6 +66,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
